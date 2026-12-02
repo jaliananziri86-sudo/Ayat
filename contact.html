@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safari & City Tours | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Safari <span>&</span> City Tours</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="packages.html">Packages</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-banner"><p class="eyebrow">We would like to hear from you</p><h1>Contact us</h1><p>Send an enquiry about a destination or tour package.</p></section>
+    <section class="section contact-layout">
+      <form id="contactForm" class="contact-form">
+        <label for="name">Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="tour">Tour choice</label>
+        <select id="tour" name="tour" required>
+          <option value="">Select a tour</option>
+          <option>City Discovery</option><option>Nature Escape</option><option>Lake Relaxation</option><option>Wildlife Explorer</option>
+        </select>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+        <button class="button" type="submit">Submit enquiry</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+      <aside class="contact-info">
+        <h2>Office information</h2>
+        <p><strong>Agency:</strong> Safari & City Tours</p>
+        <p><strong>Location:</strong> Kampala, Uganda </p>
+        <p><strong>Email:</strong> info@safaricity.example</p>
+        <p><strong>Telephone:</strong> +256 705709025 </p>
+        
+      </aside>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Safari & City Tours.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
